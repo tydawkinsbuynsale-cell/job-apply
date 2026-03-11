@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome - LinkedIn Auto Apply</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    
+    .container {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      max-width: 800px;
+      width: 100%;
+      padding: 50px;
+      text-align: center;
+    }
+    
+    .logo {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #0A66C2 0%, #0856a8 100%);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 30px;
+      font-size: 40px;
+      color: white;
+      font-weight: bold;
+    }
+    
+    h1 {
+      font-size: 36px;
+      color: #1a1a1a;
+      margin-bottom: 15px;
+    }
+    
+    .subtitle {
+      fontSize: 18px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+      text-align: left;
+    }
+    
+    .feature {
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 12px;
+    }
+    
+    .feature-icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    
+    .feature h3 {
+      font-size: 16px;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+    }
+    
+    .feature p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.5;
+    }
+    
+    .warning {
+      background: #fff3cd;
+      border: 2px solid #ffc107;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 30px 0;
+      text-align: left;
+    }
+    
+    .warning-title {
+      font-weight: 600;
+      color: #856404;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    
+    .warning p {
+      color: #856404;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #0A66C2 0%, #0856a8 100%);
+      color: white;
+      padding: 16px 40px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      margin-top: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(10, 102, 194, 0.3);
+    }
+    
+    .steps {
+      text-align: left;
+      margin: 30px 0;
+    }
+    
+    .step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+    
+    .step-number {
+      width: 32px;
+      height: 32px;
+      background: #0A66C2;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+    
+    .step-content h4 {
+      font-size: 16px;
+      margin-bottom: 5px;
+      color: #1a1a1a;
+    }
+    
+    .step-content p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🚀</div>
+    <h1>Welcome to LinkedIn Auto-Apply!</h1>
+    <p class="subtitle">Your intelligent job application assistant</p>
+    
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <h3>Smart Filtering</h3>
+        <p>Target specific jobs by category, location, and experience level</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <h3>Fast Automation</h3>
+        <p>Apply to dozens of jobs in minutes with Easy Apply</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>Track Progress</h3>
+        <p>Real-time stats and application history</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <h3>Safe & Smart</h3>
+        <p>Human-like delays and daily limits to stay safe</p>
+      </div>
+    </div>
+    
+    <div class="warning">
+      <div class="warning-title">⚠️ Important: Read Before Using</div>
+      <p>
+        This extension automates interactions with LinkedIn, which may violate LinkedIn's Terms of Service. 
+        Use responsibly and at your own risk. Your LinkedIn account could be restricted or banned. 
+        We recommend starting with low daily limits (20-30) and appropriate delays (5+ seconds).
+      </p>
+    </div>
+    
+    <h2 style="margin-top: 40px; margin-bottom: 20px; font-size: 24px;">Quick Start Guide</h2>
+    
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h4>Go to LinkedIn Jobs</h4>
+          <p>Navigate to linkedin.com/jobs and search for your desired positions</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h4>Open the Extension</h4>
+          <p>Click the extension icon in your Chrome toolbar</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h4>Configure Settings</h4>
+          <p>Set your job categories, filters, and daily limits</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h4>Start Applying</h4>
+          <p>Click "Start Applying" and watch the magic happen!</p>
+        </div>
+      </div>
+    </div>
+    
+    <a href="https://www.linkedin.com/jobs" class="cta-button" target="_blank">
+      Go to LinkedIn Jobs →
+    </a>
+    
+    <p style="margin-top: 40px; font-size: 14px; color: #999;">
+      Not affiliated with or endorsed by LinkedIn Corporation
+    </p>
+  </div>
+</body>
+</html>

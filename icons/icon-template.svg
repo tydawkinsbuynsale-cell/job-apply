@@ -1,0 +1,30 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="128" height="128" rx="20" fill="#0A66C2"/>
+  
+  <!-- Briefcase Icon -->
+  <g transform="translate(32, 36)">
+    <!-- Briefcase body -->
+    <rect x="4" y="12" width="56" height="40" rx="4" fill="white"/>
+    
+    <!-- Briefcase handle -->
+    <path d="M 20 12 L 20 8 Q 20 4 24 4 L 40 4 Q 44 4 44 8 L 44 12" 
+          stroke="white" 
+          stroke-width="3" 
+          fill="none"/>
+    
+    <!-- Briefcase lock -->
+    <circle cx="32" cy="32" r="4" fill="#0A66C2"/>
+  </g>
+  
+  <!-- Optional: Add "LA" text alternative -->
+  <!-- Uncomment to use text instead of briefcase -->
+  <!--
+  <text x="64" y="80" 
+        font-family="Arial, sans-serif" 
+        font-size="48" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle">LA</text>
+  -->
+</svg>

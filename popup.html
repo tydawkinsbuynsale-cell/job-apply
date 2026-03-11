@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Auto Apply</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M20 7h-4V5l-2-2h-4L8 5v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM10 5h4v2h-4V5zm10 15H4V9h16v11z" fill="#0A66C2"/>
+        </svg>
+        <h1>LinkedIn Auto Apply</h1>
+      </div>
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready</span>
+      </div>
+    </header>
+
+    <!-- Quick Stats -->
+    <div class="stats-container">
+      <div class="stat-card">
+        <div class="stat-value" id="appliedCount">0</div>
+        <div class="stat-label">Applied Today</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="remainingCount">50</div>
+        <div class="stat-label">Remaining</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="successRate">0%</div>
+        <div class="stat-label">Success Rate</div>
+      </div>
+    </div>
+
+    <!-- Control Panel -->
+    <div class="control-panel">
+      <button id="startBtn" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M4 3l8 5-8 5V3z"/>
+        </svg>
+        Start Applying
+      </button>
+      <button id="stopBtn" class="btn btn-secondary" disabled>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M4 4h8v8H4z"/>
+        </svg>
+        Stop
+      </button>
+    </div>
+
+    <!-- Settings Sections -->
+    <div class="settings-section">
+      <h2 class="section-title">Job Categories</h2>
+      <div class="input-group">
+        <input type="text" id="jobCategories" class="input" 
+               placeholder="e.g., Software Engineer, Developer, Data Analyst"
+               value="Software Engineer, Developer">
+      </div>
+      <div class="hint">Separate multiple categories with commas</div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Location</h2>
+      <div class="input-group">
+        <input type="text" id="location" class="input" 
+               placeholder="City, State or 'Remote'">
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Experience Level</h2>
+      <div class="checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="expEntry" checked>
+          <span>Entry Level</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="expAssociate" checked>
+          <span>Associate</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="expMid" checked>
+          <span>Mid-Senior Level</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="expSenior">
+          <span>Senior/Director</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Job Type</h2>
+      <div class="checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="typeFullTime" checked>
+          <span>Full-time</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="typePartTime">
+          <span>Part-time</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="typeContract">
+          <span>Contract</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="typeInternship">
+          <span>Internship</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Work Location</h2>
+      <div class="checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="workRemote" checked>
+          <span>Remote</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="workHybrid" checked>
+          <span>Hybrid</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="workOnsite">
+          <span>On-site</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Application Limits</h2>
+      <div class="slider-group">
+        <label for="dailyLimit">Daily Limit: <span id="dailyLimitValue">50</span></label>
+        <input type="range" id="dailyLimit" class="slider" min="10" max="150" value="50">
+      </div>
+      <div class="slider-group">
+        <label for="delayTime">Delay Between Applications: <span id="delayTimeValue">5</span>s</label>
+        <input type="range" id="delayTime" class="slider" min="3" max="15" value="5">
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2 class="section-title">Options</h2>
+      <div class="checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="easyApplyOnly" checked>
+          <span>Easy Apply Only</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="skipApplied" checked>
+          <span>Skip Already Applied</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="saveJobs">
+          <span>Save Jobs Before Applying</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <button id="resetBtn" class="btn-link">Reset to Defaults</button>
+      <button id="historyBtn" class="btn-link">View History</button>
+    </footer>
+
+    <!-- Warning Banner -->
+    <div class="warning-banner">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+        <path d="M8 0C3.6 0 0 3.6 0 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm1 12H7V7h2v5zm0-6H7V4h2v2z"/>
+      </svg>
+      <span>Use responsibly. Mass applications may violate LinkedIn's Terms of Service.</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

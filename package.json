@@ -1,0 +1,22 @@
+{
+  "name": "linkedin-auto-apply",
+  "version": "1.0.0",
+  "description": "Automate LinkedIn job applications with clean UI and smart filters",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "build": "echo 'No build step required - Chrome extension ready to load'",
+    "zip": "powershell Compress-Archive -Path ./* -DestinationPath ../linkedin-auto-apply.zip -Force"
+  },
+  "keywords": [
+    "linkedin",
+    "job-application",
+    "automation",
+    "chrome-extension",
+    "easy-apply"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  }
+}
